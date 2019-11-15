@@ -15,8 +15,9 @@ Configure the video driver:
 sudo raspi-config
 ```
 * Choose "7 Advanced Options"
-* Choose "A6 GL Driver"
-* Choose "G1 GL (Full KMS)"
+* Choose "A7 GL Driver"
+  * Choose "G2 GL (Fake KMS)" if you are using a touch screen otherwise the pi will crash on startup, could be related to this bug: https://github.com/raspberrypi/firmware/issues/1204).
+  * Choose "G3 GL (Full KMS)" if you are using an external screen.
 * Then Finish and reboot
 
 Remove/Move the old video driver
@@ -29,7 +30,7 @@ sudo reboot
 Then we need to install Java, run these commands from the terminal: 
 ```bash
 apt-get update
-apt-get install openjdk-8-jdk
+apt-get install openjdk-11-jdk
 ```
 
 Make sure your system is using the correct JDK:
@@ -38,9 +39,9 @@ java -version
 ```
 
 ```
-java version "1.8.0_65"
-Java(TM) SE Runtime Environment (build 1.8.0_65-b17)
-Java HotSpot(TM) Client VM (build 25.65-b01, mixed mode)
+openjdk 11.0.5 2019-10-15
+OpenJDK Runtime Environment (build 11.0.5....)
+OpenJDK Server VM (build 11.0.5...)
 ```
 
 ### Download and start UGS
@@ -65,9 +66,38 @@ Make sure UGS uses the **JSSC** connection driver, otherwise the connection to t
 ![Connection driver](https://user-images.githubusercontent.com/8962024/40659348-4a279b84-634e-11e8-91f6-19bcc6f0e16e.png)
 
 ## Building on Raspberry Pi
+Building UGS on a Raspberry Pi is slooow but can be done.
+
+### Install Java and Maven
+Then we need to install Java, run these commands from the terminal: 
+```bash
+apt-get update
+apt-get install openjdk-11-jdk maven
+```
+
+Make sure your system is using the correct JDK:
+```bash
+java -version
+```
+
+```
+openjdk 11.0.5 2019-10-15
+OpenJDK Runtime Environment (build 11.0.5....)
+OpenJDK Server VM (build 11.0.5...)
+```
+
+### Download the source for UGS
+
+Download the latest source and unzip it
+```
+wget https://github.com/winder/Universal-G-Code-Sender/archive/master.zip
+unzip -o master.zip 
+```
+
 Due to a limitation in the pendant UI module build script, the software can't be completely built on an RaspberryPi. 
 
 You would need to inactivate the pendant UI module by disabling the profile:
 ```
+cd master
 mvn install -P '!create-pendant-web-ui'
 ```
