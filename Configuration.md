@@ -8,6 +8,8 @@
   * [Panels and windows](#configuring-panels-and-windows)
   * [Visualizer colors](#configuring-the-visualizer-colors)
   * [Macros](#configuring-macros)
+  * [Using dark theme](#using-dark-theme)
+  * [Gamepad and joystick](#gamepad-and-joystick)
 * [UGS Classic](#configuring-ugs-classic)
   * [Configuration files](#configuration-files-1)
 
@@ -52,15 +54,15 @@ It contains `UniversalGcodeSender.json` which holds the settings such as: jog fe
 
 The UGS platform settings is located in your home directory. These settings contains the positions of the windows, and which modules you have loaded:
 * **Windows**: C:/users/[your username>]/.ugsplatform
-* **Mac**: ~/Library/Preferences/ugsplatform
+* **Mac**: ~/Library/Application Support/ugsplatform
 * **Linux**: ~/.ugsplatform
 
 ### Log files
 When creating a issuer it's often helpful for us to trace the error in your log file. These are located here:
-* **Windows 7 and higher**: C:/Users/[your username>]/AppData/Roaming/ugsplatform/2.0-SNAPSHOT/var/log/messages.log
-* **Windows XP**: C:/Documents and Settings/[your username>]/Application Data/ugsplatform/2.0-SNAPSHOT/var/log/messages.log
-* **Mac**: ~/Library/Application Support/ugsplatform/2.0-SNAPSHOT/dev/var/log/messages.log
-* **Linux**: ~/.ugsplatform/2.0-SNAPSHOT/var/log/messages.log
+* **Windows 7 and higher**: C:/Users/[your username>]/.ugsplatform/2.X/var/log/messages.log
+* **Windows XP**: C:/Documents and Settings/[your username>]/.ugsplatform/2.X/var/log/messages.log
+* **Mac**: ~/Library/Application Support/ugsplatform/2.X/dev/var/log/messages.log
+* **Linux**: ~/.ugsplatform/2.X/var/log/messages.log
 
 ### Configuring the toolbar
 The toolbar can be configured by right clicking in the toolbar and choose `Customize`. From there new icons can be added and removed. New toolbars can be added or hidden.
@@ -68,13 +70,27 @@ The toolbar can be configured by right clicking in the toolbar and choose `Custo
 ![Toolbar customization](https://github.com/winder/Universal-G-Code-Sender/blob/master/pictures/customize_toolbar.gif)
 
 ### Configuring panels and windows
-TBD
+All panels and windows can be resized and moved to different locations by dragging and dropping them:
+
+![Resizing windows](https://github.com/winder/Universal-G-Code-Sender/blob/master/pictures/2.0_platform_resizing_windows.gif)
 
 ### Configuring the visualizer colors
 TBD
 
 ### Configuring Macros
 TBD
+
+### Using dark theme
+There is a dark theme (Look and Feel) in UGS that can be enabled through the settings:
+* Open the preferences:<br/>
+![Open preferences](https://github.com/winder/Universal-G-Code-Sender/blob/master/pictures/dark_laf1.png)
+* Go to `Apperance -> Look and feel` and choose *FlatLaf Dark*:<br/>
+![Select FlatLaf dark](https://github.com/winder/Universal-G-Code-Sender/blob/master/pictures/dark_laf2.png)
+* Restart and the dark themed UGS is used:<br/>
+![UGS with FlatLaf dark](https://github.com/winder/Universal-G-Code-Sender/blob/master/pictures/dark_laf3.png)
+
+### Gamepad and joystick
+See [Usage / Gamepad and joystick](Usage#gamepad-and-joystick)
 
 ## Configuring UGS Classic
 
