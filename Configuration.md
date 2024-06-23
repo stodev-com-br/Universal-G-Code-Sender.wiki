@@ -107,7 +107,13 @@ The editor will be shown by default when opening gcode files, this behavior can 
 
 
 ### Configuring the visualizer colors
-TBD
+The visualizer colors can be changed from the menu **Tools** -> **Options**. 
+In the dialog that pops up go to the tab **Visualizer** which will bring up this window.
+
+**Note:** for linear movement colors there are four different colors which will be mixed depending on the feed and spindle speed.
+
+![image](https://github.com/winder/Universal-G-Code-Sender/assets/8962024/813cf3b8-c9ef-41f8-b4b9-e3ef7f4b24cd)
+
 
 ### Configuring Macros
 TBD
