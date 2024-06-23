@@ -107,8 +107,11 @@ The editor will be shown by default when opening gcode files, this behavior can 
 
 
 ### Configuring the visualizer colors
-The visualizer colors can be changed from the menu **Tools** -> **Options**. 
-In the dialog that pops up go to the tab **Visualizer** which will bring up this window.
+The visualizer colors can be changed from the settings:
+
+1. In UGS select **Tools** -> **Options** (Windows and Linux) or **ugsplatform** -> **Preferences** (macOS).
+2. Click **UGS**
+3. Click on the **Visualizer** tab
 
 **Note:** for linear movement colors there are four different colors which will be mixed depending on the feed and spindle speed.
 
