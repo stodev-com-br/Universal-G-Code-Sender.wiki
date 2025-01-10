@@ -155,6 +155,10 @@ The machine tool position is represented with a yellow cone and displays its rel
 
 ![image](https://github.com/winder/Universal-G-Code-Sender/assets/8962024/98a82265-4074-42c7-947b-00a6094091dc)
 
+The display units can be changed from metric to imperial with this button. This will change the display and working units throughout the entire application:
+![Screenshot 2025-01-10 at 08 28 23](https://github.com/user-attachments/assets/8588e93e-9905-4c5a-97fd-876dd6bbf4e1)
+
+
 ## Toolbox
 The toolbox is a window with common actions needed to operate the machine. The actions displayed are customizable so that only the buttons you use are available. If an action can't be used at the moment it will be greyed out, ie when no machine is connected or a file loaded.
 
