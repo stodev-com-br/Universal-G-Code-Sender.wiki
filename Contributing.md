@@ -9,12 +9,12 @@ If you're planning to make a lot of changes please create an issue to discuss im
 
 
 ### Translations
-We are currently using [POEditor](https://poeditor.com/join/project/2J2hB5I41Z) to manage localization. If you would like to help please consider signing up to contribute through this service.
+We are currently using Crowdin to manage localization. If you would like to help please consider signing up to contribute through this service.
 
-To join the project sign up here: https://poeditor.com/join/project/2J2hB5I41Z
+To join the project sign up here: https://translate.universalgcodesender.com/
 
 ### Adding a new language
-You can add a new language from POEditor and start translating.
+You can request to add a new language from Crowdin and start translating.
 
 If you want to stop here, create a ticket on GitHub and someone will update the project. To finish the job completely you'll need to know how to use [git](https://git-scm.com/).
 
