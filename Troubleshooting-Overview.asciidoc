@@ -36,14 +36,13 @@ If your problem doesn't fit into the above, it may be that the problem is actual
 |===
 
 == UGS is not working properly
-=== Recent Upgrade - Reset Preferences
-If you have recently upgraded UGS and it has been a long time since the previous upgrade, sometimes the preference files need to be reset. Preferences are kept in a user directory called `.ugsplatform` for `v2.0` and `.ugs` for `v1.0`, and deleting (or renaming) this directory will reset UGS back to the defaults.
+=== Resetting Cache
+If you have recently upgraded UGS, sometimes the cache files need to be reset. The Cache is kept in a user directory called `ugsplatform` and deleting (or renaming) this directory will force UGS to recreate it.
 
-The exact path varies between the major operating systems because of where they keep user data. 
-Check out these pages for where the settings are located:
-
-* link:Configuration#configuring-ugs-platform[UGS Platform]
-* link:Configuration#configuring-ugs-classic[UGS Classic]
+The location of the directory is as the following:
+* Windows: `C:/Users/[your username>]/AppData/Roaming/ugsplatform`
+* Linux: `~/.cache/ugsplatform`
+* MacOSX: `~/Library/Application Support/ugsplatform`
 
 === Java Version
 UGS Platform comes bundled with a tested Java version so there is no need to install it separatly. Currently UGS requires Java 8 or Java 13, but some people have tried it with more recent versions of Java which may not work. Issue link:https://github.com/winder/Universal-G-Code-Sender/issues/1151[#1151] shows how to change Java versions for several operating systems.
