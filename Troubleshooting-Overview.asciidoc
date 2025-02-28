@@ -40,6 +40,7 @@ If your problem doesn't fit into the above, it may be that the problem is actual
 If you have recently upgraded UGS, sometimes the cache files need to be reset. The Cache is kept in a user directory called `ugsplatform` and deleting (or renaming) this directory will force UGS to recreate it.
 
 The location of the directory is as the following:
+
 * Windows: `C:/Users/[your username>]/AppData/Roaming/ugsplatform`
 * Linux: `~/.cache/ugsplatform`
 * MacOSX: `~/Library/Application Support/ugsplatform`
