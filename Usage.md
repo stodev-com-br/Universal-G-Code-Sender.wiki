@@ -170,11 +170,12 @@ The toolbar can be configured by right clicking in the toolbar and choose `Custo
 ![Toolbar customization](https://github.com/winder/Universal-G-Code-Sender/blob/master/pictures/customize_toolbar.gif)
 
 ## Digital read-out
-The Digital read-out (or Controller state) panel displays the current status of your machine such as the work/machine coordinates, machine/spindle speeds and gcode states.
+The Digital read-out (or Controller state) panel displays the current status of your machine such as the work coordinates, machine/spindle speeds and gcode states. 
 
-![Controller state (DRO)](https://winder.github.io/ugs_website/img/guide/platform/controller_state.png)
+![Controller state (DRO)](https://github.com/user-attachments/assets/487c5223-2ce2-4255-9998-88f10373a691)
 
-* Shows both the machine and work coordinates
+* Shows work coordinates
+* Can optionally show machine coordinates from settings
 * It has buttons for zeroing the work coordinates for each axis
 * Changeable work coordinates using simple mathematical expressions<br>You can either set an exact coordinate or, as an example, use the following # / 2 to divide the current position in half. The #-character will be replaced with current position. If you start your expression with * or / the current position is prepended.
 * Shows the current machine state (Idle, Run, Jog, Alarm, etc.)
