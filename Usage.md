@@ -304,4 +304,7 @@ We do not activate the feature by default and you need to start it by either pre
 You can also make it auto start each time you start UGS by activating it in the settings:<br/>
 ![Autostart pendant](https://github.com/winder/Universal-G-Code-Sender/raw/master/pictures/2.0_platform_pendant_autostart.png)
 
+Files will be saved and loaded to a temporary folder by default. You can also set this workspace directory setting folder which will make the pendant display those files instead:
+
+<img width="751" height="648" alt="image" src="https://github.com/user-attachments/assets/e29aae82-aaec-4e41-a570-4e3d5d45c958" />
 
