@@ -3,6 +3,7 @@
   * [Setup Wizard](#setup-wizard)
 * [UGS Platform](#configuring-ugs-platform)
   * [Configuration files](#configuration-files)
+  * [Language](#language)
   * [Log files](#log-files)
   * [Toolbar](#configuring-the-toolbar)
   * [Panels and windows](#configuring-panels-and-windows)
@@ -12,6 +13,7 @@
   * [Gamepad and joystick](#gamepad-and-joystick)
 * [UGS Classic](#configuring-ugs-classic)
   * [Configuration files](#configuration-files-1)
+  * [Language](#language-1)
 
 ## Configuring the Controller
 
@@ -53,29 +55,68 @@ It contains `UniversalGcodeSender.json` which holds the settings such as: jog fe
 * **Linux**: ~/.ugs 
 
 The UGS platform settings is located in your home directory. These settings contains the positions of the windows, and which modules you have loaded:
+
+For UGS 2.0.13 or later they are located here:
+* **Windows 7 and higher**: C:/Users/[your username>]/AppData/Roaming/ugsplatform
+* **Windows XP**: C:/Documents and Settings/[your username>]/AppData/Roaming/ugsplatform
+* **Mac**: ~/Library/Application Support/ugsplatform
+* **Linux**: ~/.ugsplatform and ~/.cache/ugsplatform
+
+For UGS 2.0.12 or earlier they are located here:
 * **Windows**: C:/users/[your username>]/.ugsplatform
 * **Mac**: ~/Library/Application Support/ugsplatform
 * **Linux**: ~/.ugsplatform
 
+### Language
+To change the language in UGS. Open `Preferences`, select `UGS`, `Sender Options` and finally set your language. Click `Apply` and restart UGS for changes to be applied.
+
+<img src="https://user-images.githubusercontent.com/8962024/220109180-0afc492e-6bc4-4ea8-92d1-f81b3a308a40.png" width=500 alt="UGS platform language settings"/>
+
 ### Log files
-When creating a issuer it's often helpful for us to trace the error in your log file. These are located here:
-* **Windows 7 and higher**: C:/Users/[your username>]/.ugsplatform/2.X/var/log/messages.log
-* **Windows XP**: C:/Documents and Settings/[your username>]/.ugsplatform/2.X/var/log/messages.log
+When creating an issue it is often helpful for us to trace the error in your log file. 
+
+For UGS 2.0.13 or later they are located here:
+* **Windows 7 and higher**: C:/Users/[your username>]/AppData/Roaming/ugsplatform/var/log/messages.log</li>
+* **Windows XP**: C:/Documents and Settings/[your username>]/AppData/Roaming/ugsplatform/var/log/messages.log</li>
+* **Mac**: ~/Library/Application Support/ugsplatform/var/log/messages.log</li>
+* **Linux**: ~/.ugsplatform/var/log/messages.log</li>
+
+For UGS 2.0.12 or earlier are located here:
+* **Windows 7 and higher**: C:/Users/[your username>]/.ugsplatform/2.X/dev/var/log/messages.log
+* **Windows XP**: C:/Documents and Settings/[your username>]/.ugsplatform/2.X/dev/var/log/messages.log
 * **Mac**: ~/Library/Application Support/ugsplatform/2.X/dev/var/log/messages.log
-* **Linux**: ~/.ugsplatform/2.X/var/log/messages.log
+* **Linux**: ~/.ugsplatform/2.X/dev/var/log/messages.log
 
 ### Configuring the toolbar
-The toolbar can be configured by right clicking in the toolbar and choose `Customize`. From there new icons can be added and removed. New toolbars can be added or hidden.
-
-![Toolbar customization](https://github.com/winder/Universal-G-Code-Sender/blob/master/pictures/customize_toolbar.gif)
+See [Usage / Toolbar](Usage#toolbar)
 
 ### Configuring panels and windows
 All panels and windows can be resized and moved to different locations by dragging and dropping them:
 
 ![Resizing windows](https://github.com/winder/Universal-G-Code-Sender/blob/master/pictures/2.0_platform_resizing_windows.gif)
 
+#### Disable the Welcome tab
+To disable the welcome tab you need to uncheck this checkbox:
+
+![image](https://user-images.githubusercontent.com/8962024/181166725-f1366424-3d2d-4ec3-afcd-1e4f4c4bd790.png)
+
+#### Editor settings ####
+The editor will be shown by default when opening gcode files, this behavior can be disabled in the settings by unchecking the option Show editor when opening g-code files:
+
+<img src="https://github.com/winder/Universal-G-Code-Sender/raw/master/pictures/editor-disable-settings.png" width="80%" />
+
+
 ### Configuring the visualizer colors
-TBD
+The visualizer colors can be changed from the settings:
+
+1. In UGS select **Tools** -> **Options** (Windows and Linux) or **ugsplatform** -> **Preferences** (macOS).
+2. Click **UGS**
+3. Click on the **Visualizer** tab
+
+**Note:** for linear movement colors there are four different colors which will be mixed depending on the feed and spindle speed.
+
+![image](https://github.com/winder/Universal-G-Code-Sender/assets/8962024/813cf3b8-c9ef-41f8-b4b9-e3ef7f4b24cd)
+
 
 ### Configuring Macros
 TBD
@@ -99,3 +140,9 @@ The UGS settings (which is also common with the UGS Platform edition) is located
 * **Windows**: c:/users/[your username]/.ugs
 * **Mac**: ~/Library/Preferences/ugs
 * **Linux**: ~/.ugs 
+
+### Language
+Open `Sender Settings` in the Settings menu, and select your language. Restart for changes to be applied.
+
+<img src="https://user-images.githubusercontent.com/8962024/220109294-df85cda6-26eb-4dc3-82a8-7241f7a0493c.png" width=350 alt="UGS classic settings"/><br/>
+<img src="https://user-images.githubusercontent.com/8962024/220109437-7fd19b7f-be28-472a-baf1-0c0f6724e445.png" width=300 alt="UGS classic language settings"/>

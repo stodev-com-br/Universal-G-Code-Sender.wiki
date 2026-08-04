@@ -1,72 +1,88 @@
-Generally all you need is to install [Java 8](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) or later, then download the binary distribution of Universal Gcode Sender from [here](https://github.com/winder/Universal-G-Code-Sender#downloads). For specific instructions for different operating systems see below.
+## Installing on Windows
 
-### MacOSX
-* Download and install Java from [here](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html):
-* Download UGS (either classic or platform edition) from the download link: https://github.com/winder/Universal-G-Code-Sender#downloads
-* Unpack the Universal Gcode Sender package and run the start script
+* Download `UGS Platform` for Windows from [here](https://github.com/winder/Universal-G-Code-Sender#downloads). 
+* Unpack the `.zip`-package
+* Start the program ```bin/ugsplatform64.exe```
 
-Classic version: 
-```bash
-unzip -o UniversalGcodeSender.zip -d ugs
-chmod +x ugs/start.sh
-./ugs/start.sh
-```
+[![How to install on Windows](https://github.com/winder/Universal-G-Code-Sender/assets/8962024/195c53de-61f5-4af7-b1a8-e17bf6e47591)](https://youtu.be/3OdHT98wiNs)
 
-Platform version:
-```
-unzip -o ugs-platform-app-2.0-SNAPSHOT.zip
-./ugsplatform/bin/ugsplatform
-```
 
-### Linux
 
-Make sure your system is up to date:
+## Installing on Linux
+
+* Download `UGS Platform` for Linux from [here](https://github.com/winder/Universal-G-Code-Sender#downloads). 
+* Unpack the `.tar.gz`-package
+* Start the program ```bin/ugsplatform```
+
+[![How to install on Linux](https://github.com/winder/Universal-G-Code-Sender/assets/8962024/e54c256e-21b6-4825-95b8-49dd1bea09a5)](https://youtu.be/Wc-eiw5QS-o)
+
+
+
+## Installing on Raspberry Pi OS
+
+* Download `UGS Platform` for Linux ARM or ARM64 (if you are running the 64-bit OS version) from [here](https://github.com/winder/Universal-G-Code-Sender#downloads). 
+* Unpack the `.tar.gz`-package
+* Start the program ```bin/ugsplatform```
+
+
+
+## Installing on MacOSX
+
+* Download `UGS Platform` for MacOSX from [here](https://github.com/winder/Universal-G-Code-Sender#downloads). 
+* Double click the `.dmg`-file.
+* Drag the "Universal Gcode Platform" to your applications folder.
+* Find the application in the Application folder and right click to open.<br/>There might be a warning that the application is not signed which you need to ignore.
+
+[![How to install on MacOSX](https://github.com/winder/Universal-G-Code-Sender/assets/8962024/84af8207-4690-4308-b567-e5277dfbfdc2)](https://www.youtube.com/watch?v=-iNZ1SIsly4)
+
+
+## UGS Classic
+
+<details>
+<summary>Windows</summary>
+
+* Download and install **Java 17** from [here](https://adoptium.net/temurin/releases/?package=jre&version=17&os=windows)
+* Download **UGS Classic** from [here](https://github.com/winder/Universal-G-Code-Sender#downloads)
+* Unpack the zip package
+* Run the start script ```start.bat```
+</details>
+
+<details>
+<summary>MacOSX</summary>
+
+* Download and install **Java 17** from [here](https://adoptium.net/temurin/releases/?package=jre&version=17&os=mac):
+* Download **UGS Classic** from [here](https://github.com/winder/Universal-G-Code-Sender#downloads)
+* Unpack the zip package
+* Run the start script ```start.sh```
+</details>
+
+<details>
+<summary>Linux</summary>
+
+* Make sure your system is up to date:
 ```bash
 sudo apt-get update
 sudo apt-get upgrade
 ```
 
-Then we need to install Java, run these commands from the terminal: 
+* Install Java: 
 ```bash
 apt-get update
-apt-get install openjdk-8-jdk
+apt-get install openjdk-17-jdk
 ```
 
-Make sure your system is using the correct JDK:
+* Make sure your system is using Java 17 (1.17.xx):
 ```bash
 java -version
 ```
-
 ```
-java version "1.8.0_65"
-Java(TM) SE Runtime Environment (build 1.8.0_65-b17)
+java version "1.17.0_65"
+Java(TM) SE Runtime Environment (build 1.17.0_65-b17)
 Java HotSpot(TM) Client VM (build 25.65-b01, mixed mode)
 ```
 
-Download UGS (either classic or platform edition) from the download link: https://github.com/winder/Universal-G-Code-Sender#downloads
+* Download **UGS Classic** from [here](https://github.com/winder/Universal-G-Code-Sender#downloads)
+* Run the start script ```start.sh```
+</details>
 
-Classic version:
-```bash
-unzip -o UniversalGcodeSender.zip -d ugs
-chmod +x ugs/start.sh
-./ugs/start.sh
-```
 
-Platform version:
-```
-unzip -o ugsplatform.zip
-./ugsplatform/bin/ugsplatform
-```
-
-### Raspberry PI (with raspbian)
-Refer to this page: [[Raspberry Pi]]
-
-### Windows
-Download and install Java from [https://java.com/en/download/](https://java.com/en/download/)
-
-Download UGS (either Windows or "All platforms" edition, requires Java JRE) from the download link: https://github.com/winder/Universal-G-Code-Sender#downloads
-
-Unpack the Universal Gcode Sender package and run the start one of the following scripts:
-
-<br>ugsplatform/bin/ugsplatform.exe
-<br>ugsplatform/bin/ugsplatform64.exe

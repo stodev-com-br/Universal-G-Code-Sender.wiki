@@ -8,30 +8,32 @@ To be able to build your own CNC machine you need three softwares for your tool 
 Gcode is a CNC machine programming language. To generate such instructions you could write the code yourself ([code reference](http://linuxcnc.org/docs/html/gcode.html)) or use a CAD/CAM-software which generates it from a 3D or 2D model. Here is a list with 
 different softwares and their support for different file formats.
 
-| Name                                                           | OS    | License     | Supported controllers | DWG | DXF| STL | Gcode | SVG |
-| -------------------------------------------------------------- | ------| ----------- | --------------------- | --- | ---| --- | ----- | --- |
-| [Fusion 360](https://www.autodesk.se/products/fusion-360/)     | M,W   | Commercial  | G                     | :heavy_check_mark: | :heavy_check_mark: | | :heavy_check_mark: |
-| [FreeCad](https://www.freecadweb.org/)                         | M,W,L | LGPLv2+     | G                     | :heavy_check_mark: | :heavy_check_mark: | | :heavy_check_mark: |
-| [Inventables Easel](http://easel.inventables.com/)             | Web   | Free to use | G                     | :heavy_check_mark: | | :heavy_check_mark: | :heavy_check_mark: |
-| [Kiri:Moto](https://grid.space/kiri/)                          | Web   | MIT         |                       | | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| [Carbide Create](https://carbide3d.com/carbidecreate/)         |       |             |                       | | | | | |
-| MakerCAM                                                       |       |             |                       | | | | | |
-| [F-Engrave](https://www.scorchworks.com/Fengrave/fengrave.html)| W     | ?           |                       | | | | | | 
-| EstlCAM                                                        |       |             |                       | | | | | |
-| CamBAM                                                         |       |             |                       | | | | | |
-| [Templatemaker](https://www.templatemaker.nl/)                 | Web   | Free to use |                       | | :heavy_check_mark: | | | :heavy_check_mark:|
+| Name                                                           | OS    | License     |  DWG | DXF| STL | Gcode | SVG | Bitmap trace |
+| -------------------------------------------------------------- | ------| ----------- |  --- | ---| --- | ----- | ----- | ------ |
+| [UGS Platform](http://winder.github.io/ugs_website/)           | M,W,L | GPLv3       | | :heavy_check_mark: | | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [Fusion 360](https://www.autodesk.se/products/fusion-360/)     | M,W   | Commercial  | :heavy_check_mark: | :heavy_check_mark: | | :heavy_check_mark: ||
+| [FreeCad](https://www.freecadweb.org/)                         | M,W,L | LGPLv2+     | :heavy_check_mark: | :heavy_check_mark: | | :heavy_check_mark: ||
+| [Inventables Easel](http://easel.inventables.com/)             | Web   | Free to use | :heavy_check_mark: | :heavy_check_mark: | | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [Kiri:Moto](https://grid.space/kiri/)                          | Web   | MIT         | | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: ||
+| [Carbide Create](https://carbide3d.com/carbidecreate/)         |       |             | | | | | | |
+| MakerCAM                                                       |       |             | | | | | | |
+| [F-Engrave](https://www.scorchworks.com/Fengrave/fengrave.html)| W     | ?           | | | | | | |
+| EstlCAM                                                        |       |             | | | | | | |
+| CamBAM                                                         |       |             | | | | | | |
+| [Templatemaker](https://www.templatemaker.nl/)                 | Web   | Free to use | | :heavy_check_mark: | | | :heavy_check_mark:| |
+| [karmyogi](https://karmyogi.hjlabs.in/) | Web | MIT | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
       
 _* **OS:** L=Linux, M=MacOSX, W=Windows_ <br/>
-_* **Controllers:** G=GRBL, T=TinyG, G2=g2core, S=Smoothieware, M=Marlin_ <br/>
 
 ## Gcode sender
 
-A Gcode sender is a software that connects with your controller (GRBL, TinyG, G2core, Smoothieware or Marlin) and is able to stream a gcode file to it. There are many different awesome senders out there, here we've tried to create a comparison table. Please feel free to correct any errors.
+A Gcode sender is a software that connects with your controller (GRBL, TinyG, G2core, Smoothieware, Marlin or FluidNC) and is able to stream a gcode file to it. There are many different awesome senders out there, here we've tried to create a comparison table. Please feel free to correct any errors.
 
 | Name                                                 | OS    | Controllers | Language   | License | CLI | WebUI | Gamepad | Overrides | Editor |
 | ---------------------------------------------------- | ------| ----------- | ---------- | ------- | --- | ----- | ------- | --------- | ------- |
 | [UGS Platform](http://winder.github.io/ugs_website/) | L,M,W | G,T,G2,S    | Java       | GPLv3   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | [UGS Classic](http://winder.github.io/ugs_website/)  | L,M,W | G,T,G2,S    | Java       | GPLv3   | :heavy_check_mark: | :heavy_check_mark: | :x: | :x: | :x: |
+| [gSender](https://sienci.com/gsender/)               | L,M,W | G           | Javascript | GPLv3   |     | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | |
 | [bCNC](https://github.com/vlachoudis/bCNC)           | L,M,W | G,S         | Python     | GPLv2   |     | :heavy_check_mark: | | :heavy_check_mark: | :heavy_check_mark: | 
 | [Chilipeppr](http://chilipeppr.com/)                 | L,M,W | G,T         | Javascript | GPLv2   |     | :heavy_check_mark: | | :heavy_check_mark: | :x: |
 | [cnc.js](https://github.com/cncjs/cncjs)             | L,M,W | G,T,G2,S,M  | Javascript | MIT     |     | :heavy_check_mark: | :x: | :heavy_check_mark: | :x: |
@@ -39,6 +41,7 @@ A Gcode sender is a software that connects with your controller (GRBL, TinyG, G2
 | [CNC-GCode-Controller](https://github.com/pknoe3lh/cncgcodecontroller) | W?    | M | Java | MIT   |     |  | | |
 | [SourceRabbit](https://github.com/nsiatras/sourcerabbit-gcode-sender)  | L,M,W | G | Java | GPLv2 | :x: | :x: | :x: | :x: | :x: |
 | [Candle](https://github.com/Denvi/Candle)            | L,W   | G           | C++        | GPLv3   |     |  | | |
+| [karmyogi](https://karmyogi.hjlabs.in/) | Desktop, Mobile Chromium | G,T,G2,S,M | Javascript | MIT | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | [GRBLWeb](http://xyzbots.com/grblweb.html)           | L,M,W | G           | Javascript | AGPL    |     | :heavy_check_mark: | | |
 | [Pronterface](http://www.pronterface.com/)           | L,M,W | M           | Python     | GPLv3   |     |  | | |
 | [UCCNC](https://cncdrive.com/UCCNC.html)             | W     | ?           | ?          | ?       |     |  | | |
@@ -63,6 +66,7 @@ _* **CLI:** Command Line Interface for interacting with the software without a G
 | [GRBL](https://github.com/gnea/grbl)                         | GPLv3   | 3      | :heavy_check_mark: |
 | [grblHAL](https://github.com/gnea/grbl)                      | GPLv3   | 6      | :heavy_check_mark: |
 | [Grbl_Esp32](https://github.com/bdring/Grbl_Esp32)           | GPLv3   | 6      | :heavy_check_mark: |
+| [FluidNC](https://github.com/bdring/FluidNC)                 | GPLv3   | 6      | :heavy_check_mark: |
 | [TinyG](https://github.com/synthetos/TinyG)                  | GPLv2   | 4      | :x: |
 | [g2core](https://github.com/synthetos/g2)                    | GPLv2   | 6      | :heavy_check_mark: |
 | [Smoothieware](https://github.com/Smoothieware/Smoothieware) | GPLv3   | 4      | |
